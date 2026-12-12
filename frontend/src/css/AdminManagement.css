@@ -1,0 +1,351 @@
+
+/* ADMIN MANAGEMENT PAGE */
+
+.admin-management-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 28px;
+  background: #f5f7fb;
+  color: #1c2940;
+}
+
+/* HEADER */
+
+.admin-management-page .dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.admin-management-page .dashboard-header h1 {
+  color: #1c2940;
+  font-size: 27px;
+  font-weight: 750;
+  letter-spacing: -0.6px;
+  margin: 0 0 7px;
+}
+
+.admin-management-page .dashboard-header p {
+  color: #8491a5;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-management-page .super-admin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  color: #315ca8;
+  background: #eaf1ff;
+  border: 1px solid #d9e5fb;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.5px;
+}
+
+/* MAIN FORM CARD */
+
+.admin-management-page .admin-management-form-card,
+.admin-management-page .admin-management-list-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 15px rgba(28, 45, 75, 0.035);
+}
+
+.admin-management-page .admin-management-form-card h2,
+.admin-management-page .admin-list-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #25334a;
+  font-size: 17px;
+  font-weight: 750;
+  margin: 0 0 22px;
+}
+
+.admin-management-page .admin-management-form-card h2 svg,
+.admin-management-page .admin-list-header h2 svg {
+  color: #3767b7;
+}
+
+/* FORM */
+
+.admin-management-page .admin-management-form-card form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+  align-items: end;
+}
+
+.admin-management-page .admin-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.admin-management-page .admin-form-group label {
+  color: #536179;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-management-page .admin-form-group input {
+  width: 100%;
+  height: 45px;
+  padding: 0 13px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfcfe;
+  color: #26354d;
+  font-family: inherit;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.admin-management-page .admin-form-group input::placeholder {
+  color: #a4adbc;
+}
+
+.admin-management-page .admin-form-group input:focus {
+  background: #ffffff;
+  border-color: #4778ca;
+  box-shadow: 0 0 0 3px rgba(71, 120, 202, 0.11);
+}
+
+/* CREATE BUTTON */
+
+.admin-management-page .admin-management-form-card form > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 45px;
+  padding: 0 19px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(110deg, #244d91, #3974c6);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-management-page .admin-management-form-card form > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(42, 91, 164, 0.2);
+}
+
+.admin-management-page .admin-management-form-card form > button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+
+.admin-management-page .admin-success,
+.admin-management-page .admin-error {
+  padding: 12px 14px;
+  margin: 18px 0 0;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.admin-management-page .admin-success {
+  color: #20784d;
+  background: #eaf8f0;
+  border: 1px solid #ccebd9;
+}
+
+.admin-management-page .admin-error {
+  color: #b52d35;
+  background: #fff0f0;
+  border: 1px solid #f2cece;
+}
+
+/* ADMIN LIST HEADER */
+
+.admin-management-page .admin-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.admin-management-page .admin-list-header h2 {
+  margin-bottom: 6px;
+}
+
+.admin-management-page .admin-list-header p {
+  color: #8b97a9;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* REFRESH BUTTON */
+
+.admin-management-page .admin-refresh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  color: #315ca8;
+  background: #f0f5ff;
+  border: 1px solid #dce7fa;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-management-page .admin-refresh-button:hover {
+  background: #e4edff;
+}
+
+.admin-management-page .admin-refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* TABLE */
+
+.admin-management-page .admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e9edf4;
+  border-radius: 9px;
+}
+
+.admin-management-page .admin-table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-management-page .admin-table thead {
+  background: #f4f7fc;
+}
+
+.admin-management-page .admin-table th {
+  padding: 15px 17px;
+  color: #64728a;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.admin-management-page .admin-table td {
+  padding: 16px 17px;
+  color: #536179;
+  font-size: 12px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.admin-management-page .admin-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.admin-management-page .admin-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.admin-management-page .admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-management-page .admin-table td:nth-child(2) {
+  color: #26354d;
+  font-weight: 650;
+}
+
+.admin-management-page .admin-table td:nth-child(3) {
+  overflow-wrap: anywhere;
+}
+
+/* ROLE BADGE */
+
+.admin-management-page .admin-role-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  color: #6946ad;
+  background: #f1eaff;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.3px;
+}
+
+/* EMPTY AND LOADING TEXT */
+
+.admin-management-page .admin-management-list-card > p {
+  padding: 20px;
+  margin: 0;
+  color: #8793a6;
+  background: #f8faff;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .admin-management-page .admin-management-form-card form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .admin-management-page {
+    padding: 16px;
+  }
+
+  .admin-management-page .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .admin-management-page .dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .admin-management-page .super-admin-badge {
+    font-size: 9px;
+    padding: 8px;
+  }
+
+  .admin-management-page .admin-management-form-card,
+  .admin-management-page .admin-management-list-card {
+    padding: 17px;
+  }
+
+  .admin-management-page .admin-management-form-card form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-management-page .admin-list-header {
+    align-items: flex-start;
+  }
+
+  .admin-management-page .admin-refresh-button {
+    padding: 9px;
+    font-size: 10px;
+  }
+}

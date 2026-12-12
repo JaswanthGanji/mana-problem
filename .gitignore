@@ -1,0 +1,54 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+**/node_modules/
+
+# Java / Maven
+**/target/
+*.class
+
+# Build
+dist/
+build/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local application configuration
+/backend/src/main/resources/application.properties
+
+# Local AI database
+chroma_db/
+
+# Logs
+*.log
+logs/
+
+# Local data and backups
+*.sqlite
+*.db
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local development notes / code dumps
+/backend/*.txt
+
+/Test/
+/documents/
+# Exclude local password utility
+/backend/src/main/java/com/manaproblem/backend/config/PasswordHashGenerator.java

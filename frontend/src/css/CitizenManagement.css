@@ -1,0 +1,175 @@
+
+.citizen-management-page {
+  padding: 24px;
+  color: #1e293b;
+}
+
+.citizen-management-page .dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.citizen-management-page .dashboard-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.citizen-management-page .dashboard-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.citizen-management-page .citizen-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: fit-content;
+  min-width: 240px;
+  padding: 22px 28px;
+  margin-bottom: 24px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.citizen-management-page .citizen-summary-card > svg {
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 10px;
+  box-sizing: content-box;
+  border-radius: 12px;
+}
+
+.citizen-management-page .citizen-summary-card h2 {
+  margin: 0 0 5px;
+  font-size: 26px;
+}
+
+.citizen-management-page .citizen-summary-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.citizen-management-page .citizen-list-card {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.citizen-management-page .citizen-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.citizen-management-page .citizen-list-header h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.citizen-management-page .citizen-list-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.citizen-management-page .citizen-list-header button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.citizen-management-page .citizen-list-header button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.citizen-management-page .citizen-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 380px;
+  padding: 11px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  color: #64748b;
+}
+
+.citizen-management-page .citizen-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  font-size: 14px;
+}
+
+.citizen-management-page .citizen-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.citizen-management-page .citizen-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.citizen-management-page .citizen-table th {
+  padding: 14px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.citizen-management-page .citizen-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.citizen-management-page .citizen-role {
+  display: inline-block;
+  padding: 5px 10px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .citizen-management-page {
+    padding: 14px;
+  }
+
+  .citizen-management-page .citizen-list-card {
+    padding: 16px;
+  }
+
+  .citizen-management-page .citizen-list-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .citizen-management-page .dashboard-header h1 {
+    font-size: 23px;
+  }
+}
